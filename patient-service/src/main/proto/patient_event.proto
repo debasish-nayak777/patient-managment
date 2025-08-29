@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package patient.events;
+
+// Generates multiple Java classes (one per message), helpful for better class organization
+option java_multiple_files = true;
+
+message PatientEvent {
+  string patientId = 1;   // Unique identifier for the patient
+  string name = 2;        // Patient's name
+  string email = 3;       // Patient's email
+  string event_type = 4;  // E.g., "CREATED", "UPDATED", etc.
+}
